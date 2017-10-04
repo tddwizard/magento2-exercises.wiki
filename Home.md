@@ -2,10 +2,7 @@ This wiki contains the exercise descriptions. The repository can be installed as
 
 # Integration Tests
 
-## Configuration
-
-- [[Description|Integration Test: Configuration]]
-- Solution (tbd)
+## Chapter 1: [[Configuration|Integration Test: Configuration]]
 
 #### Learning goal:
 
@@ -13,23 +10,22 @@ This wiki contains the exercise descriptions. The repository can be installed as
 - use the object manager in integration tests
 - access framework configuration in integration tests
 
-## Frontend controllers
+## Chapter 2: [[Controllers|Integration Test: Controllers]]
 
-### Redirect
+#### Learning goal:
 
-### Response body
+- use the base controller test case
+- use annotations for application state
+- use data fixtures
+- test ACL for backend controllers
 
-### Customer session
+## Chapter 3: [[Database Layer|Integration Test: Database Layer]]
 
-## Backend controllers
+#### Learning goal:
 
-### ACL
-
-## Database layer
-
-### Collection filters
-
-### Repositories
+- test repositories
+- test collection filters
+- write testable abstractions
 
 # Unit Tests
 
