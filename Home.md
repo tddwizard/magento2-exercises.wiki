@@ -6,6 +6,15 @@ This wiki contains the exercise descriptions. The repository can be installed as
 
 ### Module activation
 
+- [[Description|Integration Test: Module Activation]]
+- Solution (tbd)
+
+#### Learning goal:
+
+- create integration test suite and first test
+- use the object manager in integration tests
+
+
 ### Plugin registration
 
 ### Preference setting
