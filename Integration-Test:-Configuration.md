@@ -8,6 +8,8 @@ These exercises cover tests for module configuration
 
 # Exercise 1: Module Activation
 
+Create a new module in `app/code/TddWizard/ExerciseModule`.
+
 The essential files in any Magento module are `registration.php` and `module.xml` to define and activate the module.
 
 Even for those, you can start with a test.
