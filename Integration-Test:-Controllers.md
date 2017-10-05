@@ -21,12 +21,21 @@ Now write the controller that handles the form, `TddWizard\ExerciseContact\Contr
 
 - Start by testing that the response is a redirect back to the form. 
 - Then test if a success message "We received your inquiry and will contact you shortly" is saved in the session.
+- Also write tests for invalid input (empty message body, invalid email address) and test for appropiate error messages instead of the success message.
+- **Optional:** save form data in session if there was an error and remove saved form data on success. Also test that the form is prefilled if there is saved data.
 
 Take a look at the `assert...` methods from the `AbstractController` test base class, they will be useful.
 
 Do not actually save anything yet, that's part of the next exercise.
 
 # Excercise 3: Test DB Side Effects
+
+Now it's time to save the posted data. Add assertions to the tests from the previous exercise for:
+
+- a new inquiry is saved with the posted data
+- nothing is saved if the posted data was invalid
+
+Use the `IncquiryRepository` to inspect the database. Try out, how the `@magentoDbIsolation enabled` annotation affects the test database.
 
 # Excercise 4: Customer Session
 
