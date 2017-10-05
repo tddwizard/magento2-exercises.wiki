@@ -13,7 +13,7 @@ Check out the `2-1-contact` branch. It contains a module skeleton with one custo
 
 First, we need to display the form.
 
-Write a custom controller `TddWizard\ExerciseContact\Controller\Form`. Start with a test case that extends `Magento\TestFramework\TestCase\AbstractController` and use `dispatch()` to call your controller (`exercise_contact/form`). Write at least one assertion to test if a form is displayed with `exercise_contact/save` as action.
+Write a custom controller `TddWizard\ExerciseContact\Controller\Form`. Start with a test case that extends `Magento\TestFramework\TestCase\AbstractController` and use `dispatch()` to call your controller (`exercise_contact/form`). Write at least one assertion to test if a form is displayed with `exercise_contact/save` as action. The form should contain a text input `email` and a text area `message`.
 
 # Excercise 2: Test Redirect Response
 
@@ -38,5 +38,11 @@ Now it's time to save the posted data. Add assertions to the tests from the prev
 Use the `IncquiryRepository` to inspect the database. Try out, how the `@magentoDbIsolation enabled` annotation affects the test database.
 
 # Excercise 4: Customer Session
+
+For logged in customers, the email address field should not be displayed, and the saved email address should come from the customer account.
+
+Extend your tests for this new case.
+
+Use `@magentoDataFixture` with one of the fixtures of the core test suite to create a test customer. Use the customer session to set the test customer as logged in.
 
 # Exercise 5: Admin Controller and ACL
