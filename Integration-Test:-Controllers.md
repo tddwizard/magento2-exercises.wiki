@@ -1,0 +1,24 @@
+These exercises cover tests on a controller level, that test a whole request/response cycle. They simulate a request and inspect the response and/or side effects.
+
+## You will learn
+
+- use the base controller test case
+- use annotations for application state
+- use data fixtures
+- test ACL for backend controllers
+
+# Excercise 1: Inspect Response Body
+
+Check out the `2-1-contact` branch. It contains a module skeleton with one custom model `Inquiry`. We will write a custom contact form that saves the input in the `inquiry` table.
+
+First, we need to display the form.
+
+Write a custom controller `TddWizard\ExerciseContact\Controller\Form`. Start with a test case that extends `Magento\TestFramework\TestCase\AbstractController` and use `dispatch()` to call your controller (`exercise_contact/form`). Write at least one assertion to test if a form is displayed with `exercise_contact/post` as action.
+
+# Excercise 2: Test Redirect Response
+
+# Excercise 3: Test DB Side Effects
+
+# Excercise 4: Customer Session
+
+# Exercise 5: Admin Controller and ACL
