@@ -9,7 +9,7 @@ These exercises cover tests on a controller level, that test a whole request/res
 
 # Excercise 1: Inspect Response Body
 
-Check out the `2-1-contact` branch. It contains a module skeleton with one custom model `Inquiry`. We will write a custom contact form that saves the input in the `inquiry` table.
+Check out the `2-contact` branch. It contains a module skeleton with one custom model `Inquiry`. We will write a custom contact form that saves the input in the `inquiry` table.
 
 First, we need to display the form.
 
@@ -46,3 +46,15 @@ Extend your tests for this new case.
 Use `@magentoDataFixture` with one of the fixtures of the core test suite to create a test customer. Use the customer session to set the test customer as logged in.
 
 # Exercise 5: Admin Controller and ACL
+
+The module already contains generated code for an admin grid. Let's write a simple test case to verify that the grid loads and shows saved inquiries.
+
+Write a new test case that extends `Magento\TestFramework\TestCase\AbstractBackendController`. This base class takes care of authentication for the admin user.
+
+Use the `InquiryRepository` to save a new inquiry before dispatching the grid controller.
+
+You will notice that the test case already contains two tests which are marked as incomplete by default:
+- AclHasAccess test is not complete
+- Acl test is not complete
+
+Provide values for the `$uri` and `$resource` attributes to automatically test access control
