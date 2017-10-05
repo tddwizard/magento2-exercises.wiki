@@ -9,7 +9,7 @@ These exercises cover tests on a controller level, that test a whole request/res
 
 # Excercise 1: Inspect Response Body
 
-Check out the `2-contact` branch. It contains a module skeleton with one custom model `Inquiry`. We will write a custom contact form that saves the input in the `inquiry` table.
+Clone https://github.com/tddwizard/magento2-exercise-contact.git into `app/code/TddWizard/ExerciseContact`. It contains a module skeleton with one custom model `Inquiry`. We will write a custom contact form that saves the input in the `inquiry` table.
 
 First, we need to display the form.
 
