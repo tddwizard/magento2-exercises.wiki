@@ -24,7 +24,7 @@ This wiki contains the exercise descriptions. The repository can be installed as
 #### Learning goal:
 
 - test repositories
-- test collection filters
+- test custom attributes
 - write testable abstractions
 
 # Unit Tests
