@@ -2,6 +2,7 @@
 
 - writing tests for the database layer
 - writing testable abstractions
+- creating custom fixtures
 
 # Exercise 1: Custom Repository
 
@@ -15,3 +16,21 @@ Add a test to `InquiryRepositoryTest`, then implement `getByEmail()` as describe
 
 When you are done, compare the test with the existing `testGetList()` test, which also tests filtering inquiries  by email. Which one is simpler? What does this mean for production code?
 
+# Exercise 2: Product Attributes
+
+Clone https://github.com/tddwizard/magento2-exercise-brand.git into `app/code/TddWizard/ExerciseBrand`. It contains a module skeleton with generated code that adds a product attribute, `brand`, and will create a widget that shows products filtered by brand.
+
+First, write a test to verify that the new product attribute has been added correctly (Use `Magento\Catalog\Api\ProductAttributeRepositoryInterface` to look for the attribute).
+
+For the widget, we need a way to filter products. It is not recommended to use product collections directly, but use the service contracts, i.e. the repositories. With `getList()` it's possible to filter by attribute. But remember from the last exercise that it's relatively complex. If we follow the Magento conventions to never instantiate anything with `new`, it gets even more complex. So let's write a shortcut, **our own product repository**.
+
+Write a class `ProductBrandRepository` with a method `getProductsByBrand($brand)`. To test it, we will need a **fixture** with some products that have the brand attribute set. Unfortunately that means we cannot simply reuse the core fixtures like before, we need to write our own!
+
+You have two options:
+
+- copy and paste core fixtures, then adjust them
+- use the `tddwizard/magento2-fixtures` library: https://github.com/tddwizard/magento2-fixtures
+
+You may want to try both approaches and compare.
+
+Do not forget to use the `@magentoDbIsolation enabled` annotation
