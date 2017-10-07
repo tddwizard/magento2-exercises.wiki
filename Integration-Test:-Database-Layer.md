@@ -18,11 +18,11 @@ When you are done, compare the test with the existing `testGetList()` test, whic
 
 # Exercise 2: Product Attributes
 
-Clone https://github.com/tddwizard/magento2-exercise-brands.git into `app/code/TddWizard/ExerciseBrand`. It contains a module skeleton with generated code that adds a product attribute, `brand`, and will create a widget that shows products filtered by brand.
+Clone https://github.com/tddwizard/magento2-exercise-brands.git into `app/code/TddWizard/ExerciseBrand`. It contains a module skeleton with generated code that adds a product attribute, `brand`, and will create a block that shows products filtered by brand.
 
 First, write a test to verify that the new product attribute has been added correctly (Use `Magento\Catalog\Api\ProductAttributeRepositoryInterface` to look for the attribute).
 
-For the widget, we need a way to filter products. It is not recommended to use product collections directly, but use the service contracts, i.e. the repositories. With `getList()` it's possible to filter by attribute. But remember from the last exercise that it's relatively complex. If we follow the Magento conventions to never instantiate anything with `new`, it gets even more complex. So let's write a shortcut, **our own product repository**.
+For the block, we need a way to filter products. It is not recommended to use product collections directly, but use the service contracts, i.e. the repositories. With `getList()` it's possible to filter by attribute. But remember from the last exercise that it's relatively complex. If we follow the Magento conventions to never instantiate anything with `new`, it gets even more complex. So let's write a shortcut, **our own product repository**.
 
 Write a class `ProductBrandRepository` with a method `getProductsByBrand($brand)`. To test it, we will need a **fixture** with some products that have the brand attribute set. Unfortunately that means we cannot simply reuse the core fixtures like before, we need to write our own!
 
@@ -34,3 +34,13 @@ You have two options:
 You may want to try both approaches and compare.
 
 Do not forget to use the `@magentoDbIsolation enabled` annotation
+
+# Exercise 3: Layout
+
+Now let's create the block and display it on the product page, like this:
+
+> **Other products of $BRAND**
+> - [Product 1](#)
+> - [Product 2](#)
+
+You will need to create the block (or view model), layout XML and a template. Start by writing a **controller test** with appropiate product **fixtures** (unfortunately, testing the layout on a lower level is nearly impossible).
