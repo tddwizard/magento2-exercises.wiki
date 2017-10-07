@@ -18,7 +18,7 @@ When you are done, compare the test with the existing `testGetList()` test, whic
 
 # Exercise 2: Product Attributes
 
-Clone https://github.com/tddwizard/magento2-exercise-brand.git into `app/code/TddWizard/ExerciseBrand`. It contains a module skeleton with generated code that adds a product attribute, `brand`, and will create a widget that shows products filtered by brand.
+Clone https://github.com/tddwizard/magento2-exercise-brands.git into `app/code/TddWizard/ExerciseBrand`. It contains a module skeleton with generated code that adds a product attribute, `brand`, and will create a widget that shows products filtered by brand.
 
 First, write a test to verify that the new product attribute has been added correctly (Use `Magento\Catalog\Api\ProductAttributeRepositoryInterface` to look for the attribute).
 
