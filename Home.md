@@ -1,4 +1,4 @@
-This wiki contains the exercise descriptions. The repository can be installed as a Magento module to work on the exercises. There are branches with solutions for each exercise.
+This wiki contains the exercise descriptions for the **Test Driven Magento** course. Most exercises come with a prepared module that can be cloned from a separate repository. They have branches with solutions for each exercise.
 
 # Integration Tests
 
