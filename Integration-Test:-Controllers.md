@@ -15,6 +15,8 @@ First, we need to display the form.
 
 Write a custom controller `TddWizard\ExerciseContact\Controller\Form`. Start with a test case that extends `Magento\TestFramework\TestCase\AbstractController` and use `dispatch()` to call your controller (`exercise_contact/form`). Write at least one assertion to test if a form is displayed with `exercise_contact/save` as action. The form should contain a text input `email` and a text area `message`.
 
+For simple checks where you control the format of the HTML output, regular expressions can be sufficient. But it pays off to use a DOM parser and write some custom assertions like `assertDomElementContains($xpath, $string)`
+
 # Excercise 2: Test Redirect Response
 
 Now write the controller that handles the form, `TddWizard\ExerciseContact\Controller\Save`.
