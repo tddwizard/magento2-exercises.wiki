@@ -15,7 +15,35 @@ First, we need to display the form.
 
 Write a custom controller `TddWizard\ExerciseContact\Controller\Form`. Start with a test case that extends `Magento\TestFramework\TestCase\AbstractController` and use `dispatch()` to call your controller (`exercise_contact/form`). Write at least one assertion to test if a form is displayed with `exercise_contact/save` as action. The form should contain a text input `email` and a text area `message`.
 
-For simple checks where you control the format of the HTML output, regular expressions can be sufficient. But it pays off to use a DOM parser and write some custom assertions like `assertDomElementContains($xpath, $string)`
+For simple checks where you control the format of the HTML output, regular expressions can be sufficient. But it pays off to use a DOM parser and write custom assertions. Here are some that come in handy and could be put into an abstract base test case or a trait:
+
+    protected function assertDomElementContains(string $xpath, string $expectedString, string $message = '')
+    {
+        $dom = $this->getResponseDom();
+        $this->assertContains($expectedString, $dom->saveHTML((new \DOMXPath($dom))->query($xpath)->item(0)), $message);
+    }
+    protected function assertDomElementPresent(string $xpath, string $message = '')
+    {
+        $this->assertDomElementCount($xpath, 1, $message);
+    }
+
+    protected function assertDomElementCount(string $xpath, int $expectedCount, string $message = '')
+    {
+        $dom = $this->getResponseDom();
+        $this->assertEquals($expectedCount, (new \DOMXPath($dom))->query($xpath)->length, $message);
+    }
+
+    private function getResponseDom(): \DOMDocument
+    {
+        $dom = new \DOMDocument();
+        \libxml_use_internal_errors(true);
+        $dom->loadHTML($this->getResponse()->getBody());
+        \libxml_use_internal_errors(false);
+        return $dom;
+    }
+
+
+You can also use this package to make assertions based on CSS selectors: [phpunit/phpunit-dom-assertions](https://packagist.org/packages/phpunit/phpunit-dom-assertions) 
 
 # Excercise 2: Test Redirect Response
 
