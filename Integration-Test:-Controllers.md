@@ -45,6 +45,8 @@ For simple checks where you control the format of the HTML output, regular expre
 
 You can also use this package to make assertions based on CSS selectors: [phpunit/phpunit-dom-assertions](https://packagist.org/packages/phpunit/phpunit-dom-assertions) 
 
+Check out `solution-integration-test-1` to see a solution.
+
 # Excercise 2: Test Redirect Response
 
 Now write the controller that handles the form, `TddWizard\ExerciseContact\Controller\Form\Save`.
@@ -58,6 +60,8 @@ Take a look at the `assert...` methods from the `AbstractController` test base c
 
 Do not actually save anything yet, that's part of the next exercise.
 
+Check out `solution-integration-test-2` to see a solution.
+
 # Excercise 3: Test DB Side Effects
 
 Now it's time to save the posted data. Add assertions to the tests from the previous exercise for:
@@ -65,7 +69,10 @@ Now it's time to save the posted data. Add assertions to the tests from the prev
 - a new inquiry is saved with the posted data
 - nothing is saved if the posted data was invalid
 
-Use the `IncquiryRepository` to inspect the database. Try out, how the `@magentoDbIsolation enabled` annotation affects the test database.
+Use the `InquiryRepositoryInterface` to inspect the database. Try out, how the `@magentoDbIsolation enabled` 
+annotation affects the test database. **Tipp:** Truncate inquiry table in `setUp` method.
+
+Check out `solution-integration-test-3` to see a solution.
 
 # Excercise 4: Customer Session
 
@@ -74,6 +81,8 @@ For logged in customers, the email address field should not be displayed, and th
 Extend your tests for this new case.
 
 Use `@magentoDataFixture` with one of the fixtures of the core test suite to create a test customer. Use the customer session to set the test customer as logged in.
+
+Check out `solution-integration-test-4` to see a solution.
 
 # Exercise 5: Admin Controller and ACL
 
@@ -87,4 +96,6 @@ You will notice that the test case already contains two tests which are marked a
 - AclHasAccess test is not complete
 - Acl test is not complete
 
-Provide values for the `$uri` and `$resource` attributes to automatically test access control
+Provide values for the `$uri` and `$resource` attributes to automatically test access control.
+
+Check out `solution-integration-test-5` to see a solution.
