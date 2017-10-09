@@ -36,17 +36,9 @@ This wiki contains the exercise descriptions for the **Test Driven Magento** cou
 - create unit test suite and first test
 - create mocks and stubs for core classes with PHPUnit
 
-### Customer session stub
-
-### Message manager mock
-
 ## Chapter 2: [[Ports and Adapters|Unit Test: Ports and Adapters]]
 
 #### Learning goal:
 
 - decouple business logic from core classes
 - create custom test dummies
-
-### Customer session
-
-### Product repository

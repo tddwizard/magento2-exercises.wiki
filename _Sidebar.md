@@ -5,4 +5,4 @@
   - [[Database Layer|Integration Test: Database Layer]]
 - **Unit Tests**
   - [[Test Dummies|Unit Test: Test Dummies]]
-  - [[Adapters|Unit Test: Adapters]]
+  - [[Ports and Adapters|Unit Test: Ports and Adapters]]
