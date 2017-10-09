@@ -1,4 +1,4 @@
-These exercises give an introduction to unit tests in Magento and test dummies.
+These exercises give an introduction to unit tests in Magento and test doubles.
 
 # Exercise 1: Fake
 
@@ -18,7 +18,7 @@ an exception if it is not valid.
 The class will only need one dependency: `InquiryRepositoryInterface`. Its real implementation cannot be used - no 
 we do not have a database in unit tests!
 
-So, for tests, create a dummy implementation that saves the inquiries in memory. For this test, only the `save()` 
+So, for tests, create a fake implementation that saves the inquiries in memory. For this test, only the `save()` 
 method actually needs to be implemented, the others can stay empty.
 
 **Example**:

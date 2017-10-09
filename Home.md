@@ -29,7 +29,7 @@ This wiki contains the exercise descriptions for the **Test Driven Magento** cou
 
 # Unit Tests
 
-## Chapter 1: [[Test Dummies|Unit Test: Test Dummies]]
+## Chapter 1: [[Test Doubles|Unit Test: Test Doubles]]
 
 #### Learning goal:
 
@@ -41,4 +41,4 @@ This wiki contains the exercise descriptions for the **Test Driven Magento** cou
 #### Learning goal:
 
 - decouple business logic from core classes
-- create custom test dummies
+- create custom test doubles

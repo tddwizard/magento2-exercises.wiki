@@ -4,5 +4,5 @@
   - [[Controllers|Integration Test: Controllers]]
   - [[Database Layer|Integration Test: Database Layer]]
 - **Unit Tests**
-  - [[Test Dummies|Unit Test: Test Dummies]]
+  - [[Test Doubles|Unit Test: Test Doubles]]
   - [[Ports and Adapters|Unit Test: Ports and Adapters]]
