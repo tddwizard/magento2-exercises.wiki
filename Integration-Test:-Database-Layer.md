@@ -6,7 +6,9 @@
 
 # Exercise 1: Custom Repository
 
-For this exercise we continue working on the contacts module from [[Exercise 2|Integration Test: Controllers]]. If you did not complete that, you can also start with the module skeleton by cloning https://github.com/tddwizard/magento2-exercise-contact.git into app/code/TddWizard/ExerciseContact.
+For this exercise we continue working on the contacts module from the [[Controllers Exercises|Integration Test: 
+Controllers]]. If 
+you did not complete that, you can also start with the module skeleton by cloning https://github.com/tddwizard/magento2-exercise-contact.git into app/code/TddWizard/ExerciseContact.
 
 The generated code from [Mage2Gen](https://mage2gen.com/) already contains a repository for the `Inquiry` model and we don't usually want to write tests for generated code. In this case, the generated code had some issues and I already wrote a basic test for the repository while fixing these. The **fixture** for this test is just one inquiry model, created in `setUp()` and deleted in `tearDown()`.
 
@@ -16,9 +18,12 @@ Add a test to `InquiryRepositoryTest`, then implement `getByEmail()` as describe
 
 When you are done, compare the test with the existing `testGetList()` test, which also tests filtering inquiries  by email. Which one is simpler? What does this mean for production code?
 
+Check out `solution-integration-test-6` to see a solution.
+
 # Exercise 2: Product Attributes
 
-Clone https://github.com/tddwizard/magento2-exercise-brands.git into `app/code/TddWizard/ExerciseBrand`. It contains a module skeleton with generated code that adds a product attribute, `brand`, and will create a block that shows products filtered by brand.
+Clone https://github.com/tddwizard/magento2-exercise-brands.git into `app/code/TddWizard/ExerciseBrands`. It contains
+ a module skeleton with generated code that adds a product attribute, `brand`, and will create a block that shows products filtered by brand.
 
 First, write a test to verify that the new product attribute has been added correctly (Use `Magento\Catalog\Api\ProductAttributeRepositoryInterface` to look for the attribute).
 
@@ -35,6 +40,8 @@ You may want to try both approaches and compare.
 
 Do not forget to use the `@magentoDbIsolation enabled` annotation
 
+Check out `solution-integration-test-1` to see a solution.
+
 # Exercise 3: Layout
 
 Now let's create the block and display it on the product page, like this:
@@ -43,4 +50,6 @@ Now let's create the block and display it on the product page, like this:
 > - [Product 1](#)
 > - [Product 2](#)
 
-You will need to create the block (or view model), layout XML and a template. Start by writing a **controller test** with appropiate product **fixtures** (unfortunately, testing the layout on a lower level is nearly impossible).
+You will need to create the block, layout XML and a template. Start by writing a **controller test** with appropiate product **fixtures** (unfortunately, testing the layout on a lower level is nearly impossible).
+
+Check out `solution-integration-test-2` to see a solution.
